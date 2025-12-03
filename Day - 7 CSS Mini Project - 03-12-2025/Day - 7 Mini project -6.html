@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Navigation Bar</title>
+     <style>
+        /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+.navbar {
+    background: linear-gradient(to right, #4f8df5, #6bb8ff); /* Light gradient */
+    padding: 15px 40px;
+    display: flex;               /* Requirement */
+    justify-content: space-between; /* Requirement */
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+}
+
+/* Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;     /* Horizontal alignment */
+    gap: 25px;         /* Space between items */
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    transition: 0.3s;  /* Hover effect smooth */
+}
+
+/* Hover Effect */
+.nav-links li a:hover {
+    color: #222;       /* Requirement: change link color on hover */
+}
+
+/* Optional: Make Nav Responsive on Small Screens */
+@media (max-width: 600px) {
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+     </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Vetri Tech</div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+</body>
+</html>

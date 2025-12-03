@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Pricing Table</title>
+     <style>
+        /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Page Title */
+.title {
+    text-align: center;
+    margin: 30px 0;
+    font-size: 28px;
+}
+
+/* Flex Container */
+.pricing-container {
+    display: flex;             /* Requirement */
+    justify-content: center;
+    gap: 25px;                 /* Requirement */
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Pricing Card */
+.pricing-card {
+    width: 260px;
+    text-align: center;        /* Requirement */
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.pricing-card h2 {
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.pricing-card p {
+    margin-bottom: 8px;
+    color: #555;
+}
+
+/* Button */
+.pricing-card button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.pricing-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Highlighted Card */
+.highlight {
+    background: linear-gradient(to bottom right, #ffa366, #ff6a4d); /* Requirement */
+    color: #fff;
+}
+
+.highlight h2,
+.highlight p,
+.highlight .price {
+    color: #fff;
+}
+
+.highlight-btn {
+    background: #fff !important;
+    color: #ff6a4d !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .pricing-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+     </style>
+</head>
+<body>
+
+    <h1 class="title">Our Pricing Plans</h1>
+
+    <div class="pricing-container">
+
+        <!-- Basic Plan -->
+        <div class="pricing-card">
+            <h2>Basic</h2>
+            <p class="price">$19/mo</p>
+            <p>10 GB Storage</p>
+            <p>Email Support</p>
+            <p>Single User</p>
+            <button>Choose Plan</button>
+        </div>
+
+        <!-- Highlighted Pro Plan -->
+        <div class="pricing-card highlight">
+            <h2>Pro</h2>
+            <p class="price">$29/mo</p>
+            <p>50 GB Storage</p>
+            <p>Priority Support</p>
+            <p>Up to 3 Users</p>
+            <button class="highlight-btn">Choose Plan</button>
+        </div>
+
+        <!-- Premium Plan -->
+        <div class="pricing-card">
+            <h2>Premium</h2>
+            <p class="price">$49/mo</p>
+            <p>200 GB Storage</p>
+            <p>24/7 Support</p>
+            <p>Unlimited Users</p>
+            <button>Choose Plan</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
